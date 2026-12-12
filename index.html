@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#128 Flash Cards — Beginner</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg viewBox="0 0 48 48"><rect x="6" y="12" width="30" height="26" rx="4" fill="#9fa8da" transform="rotate(-8 21 25)"/><rect x="12" y="10" width="30" height="26" rx="4" fill="#fff"/><path d="M19 19h16M19 26h11" stroke="#283593" stroke-width="3.5" stroke-linecap="round"/></svg>
+<div><h1>#128 Flash Cards</h1><span>Beginner · TOUSI 152 Projects</span></div></header>
+<main>
+<section>
+<label style="margin-top:0">Deck</label><select id="deckSel"></select>
+<div class="stats"><span id="pos"></span><span style="color:#2e7d32" id="knowCount"></span><span style="color:#c62828" id="dontCount"></span></div>
+<div class="bar"><i id="progress"></i></div>
+<div class="scene" id="scene" style="margin-top:16px"><div class="card3d" id="card3d">
+<div class="face front"><div class="tag">Question</div><div class="text" id="frontText"></div><div class="hint">Click card to flip</div></div>
+<div class="face back"><div class="tag">Answer</div><div class="text" id="backText"></div><div class="hint">Did you know it?</div></div>
+</div></div>
+<div class="controls">
+<button class="ghost" id="prevBtn">Previous</button>
+<button class="dont" id="dontBtn">Don't know</button>
+<button class="know" id="knowBtn">I know this</button>
+<button class="ghost" id="nextBtn">Next</button>
+</div>
+<div class="controls">
+<button class="ghost" id="shuffleBtn">Shuffle deck</button>
+<button class="ghost" id="resetProgress">Reset progress</button>
+</div>
+<p id="roundMsg" style="text-align:center;font-weight:bold"></p>
+</section>
+<aside class="panel"><h2 style="margin-top:0">Manage cards</h2>
+<label>New deck name</label><input id="newDeck" placeholder="e.g. Geography">
+<button id="addDeck" style="margin-top:8px">Create deck</button>
+<button class="danger" id="delDeck" style="margin-top:8px">Delete this deck</button>
+<hr style="margin:18px 0;border:0;border-top:1px solid #e5e8f2">
+<label>Card front (question) *</label><textarea id="frontIn" rows="2"></textarea>
+<label>Card back (answer) *</label><textarea id="backIn" rows="2"></textarea>
+<button id="saveCard" style="margin-top:10px">Add card</button>
+<button class="ghost" id="cancelEdit" style="display:none;margin-top:10px">Cancel edit</button>
+<p class="err" id="err"></p>
+<h3>Cards in this deck</h3><div id="cardList"></div>
+<p style="font-size:12px;color:#666">Decks and progress save in this browser only (localStorage).</p>
+</aside>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
